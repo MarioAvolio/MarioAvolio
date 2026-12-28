@@ -1,23 +1,16 @@
-<h1 align="center">Hi, I'm Mario Avolio 👋</h1>
+# Mario Avolio
 
-<p align="center">
-  <b>AI &amp; Software Engineer</b>
-</p>
+**Machine Learning Engineer** at Machine Learning Reply, Milan.
 
-<p align="center">
-  <a href="https://marioavolio.netlify.app"><img src="https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
-  <a href="https://github.com/MarioAvolio/Mario-Avolio-CV/blob/master/Mario_Avolio_CV.pdf"><img src="https://img.shields.io/badge/📄_Resume-CV-2EA44F?style=for-the-badge" alt="CV"></a>
-  <a href="https://www.linkedin.com/in/marioavolio/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:marioavolio@protonmail.com"><img src="https://img.shields.io/badge/Email-8B89CC?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"></a>
-</p>
+I contribute to FastAPI microservices on Azure for generative AI, to chatbots that call tools, and to services that track model cost and usage limits. Before that I did computer vision research at the University of Milano-Bicocca.
 
----
+[Website](https://marioavolio.netlify.app) · [CV (PDF)](https://github.com/MarioAvolio/Mario-Avolio-CV/blob/master/Mario_Avolio_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/marioavolio/) · [Email](mailto:marioavolio@protonmail.com)
 
-I build reliable, production-ready AI and software systems.
+## Side project
 
-👉 For what I'm working on, my experience, and my skills, take a look here:
+[Agentic Microservices Portfolio](https://github.com/MarioAvolio/Portfolio): five agents work together to answer one question, each built with a different framework (LangGraph, LangChain, OpenAI Agents SDK, CrewAI, Microsoft Agent Framework). The demo runs offline on Docker Compose with a fake model.
 
-- 🌐 **Portfolio** — [marioavolio.netlify.app](https://marioavolio.netlify.app)
-- 📄 **Resume / CV** — [Mario_Avolio_CV.pdf](https://github.com/MarioAvolio/Mario-Avolio-CV/blob/master/Mario_Avolio_CV.pdf)
+## Publications
 
-📫 Feel free to reach out or open an issue/discussion!
+- [Synthetic side-scan sonar dataset generation and super-resolution for underwater mine detection](https://link.springer.com/chapter/10.1007/978-3-032-11381-8_43), ICIAP 2025 workshops, Best Paper Award
+- [From vision to execution: knowledge representation and reasoning in robots playing mobile games](https://proceedings.kr.org/2023/5/), KR 2023
